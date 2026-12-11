@@ -1,35 +1,35 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:002060,45:20A0E0,75:008080,100:00E080&height=170&section=header&text=7Scribes&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=We%20turn%20business%20knowledge%20into%20software%20that%20acts&descSize=18&descAlignY=58" width="100%" alt="7Scribes banner in deep navy, sky blue, teal and bright green" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:002060,45:20A0E0,75:008080,100:00E080&height=170&section=header&text=7Scribes&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=We%20turn%20business%20knowledge%20into%20software%20that%20acts&descSize=18&descAlignY=58" width="100%" alt="7Scribes. We turn business knowledge into software that acts. Banner in deep navy, sky blue, teal and bright green." />
 
 <p>
-  <a href="https://7scribes.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=23&duration=2600&pause=900&color=20A0E0&center=true&vCenter=true&width=720&height=48&lines=AI+agents+that+do+the+work%2C+not+just+the+talking;Websites+built+to+be+found+by+Google+and+AI;Apps%2C+video+and+automation+in+one+system" alt="7Scribes: AI agents, websites, apps, video and automation in one system" />
-  </a>
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=23&duration=2600&pause=900&color=20A0E0&center=true&vCenter=true&width=720&height=48&lines=AI+agents+that+do+the+work%2C+not+just+the+talking;Websites+built+to+be+found+by+Google+and+AI;Apps%2C+video+and+automation+in+one+system" alt="AI agents that do the work. Websites built to be found by Google and AI. Apps, video and automation in one system." />
 </p>
 
 <p>
-  <a href="https://7scribes.com"><img src="https://img.shields.io/badge/Website-7scribes.com-002060?style=for-the-badge" alt="7Scribes website" /></a>
-  <a href="https://calendly.com/sevenscribes7/free-consultation"><img src="https://img.shields.io/badge/Book%20a%20free%20call-Calendly-20A0E0?style=for-the-badge" alt="Book a free consultation" /></a>
-  <a href="mailto:contact@7scribes.com"><img src="https://img.shields.io/badge/Email-contact%407scribes.com-008080?style=for-the-badge" alt="Email contact@7scribes.com" /></a>
-  <img src="https://img.shields.io/badge/Lahore%2C%20Pakistan-Working%20worldwide-20A060?style=for-the-badge" alt="Based in Lahore, Pakistan, working worldwide" />
+  <a href="https://7scribes.com"><img src="https://img.shields.io/badge/Website-7scribes.com-002060?style=for-the-badge" alt="7Scribes official website, 7scribes.com" /></a>
+  <a href="https://calendly.com/sevenscribes7/free-consultation"><img src="https://img.shields.io/badge/Book%20a%20free%20call-Calendly-20A0E0?style=for-the-badge" alt="Book a free consultation call with 7Scribes on Calendly" /></a>
+  <a href="mailto:contact@7scribes.com"><img src="https://img.shields.io/badge/Email-contact%407scribes.com-008080?style=for-the-badge" alt="Email 7Scribes at contact@7scribes.com" /></a>
+  <img src="https://img.shields.io/badge/Lahore%2C%20Pakistan-Working%20worldwide-20A060?style=for-the-badge" alt="7Scribes is based in Lahore, Pakistan and works worldwide" />
 </p>
 
 </div>
 
-> **A scribe once turned knowledge into records. We turn business knowledge into systems.**
->
-> Your pricing, your process, your policies, your product data: most businesses keep that knowledge in people's heads and scattered documents. 7Scribes builds the layer that puts it to work, as AI agents that answer and act, websites that get found, and apps and video that sell.
+# 7Scribes: AI Agents, Web, Mobile and Growth Systems
+
+**7Scribes is an AI and software agency based in Lahore, Pakistan, founded in 2023.** We build AI agents, full-stack websites, mobile apps, AI video and search growth systems for businesses in the USA, UK, Canada and worldwide. A scribe once turned knowledge into records. We turn your business knowledge, your pricing, process, policies and product data, into software that answers, acts and sells.
+
+[Services](#ai-agent-and-software-development-services) · [Where to start](#who-we-help-and-where-to-start) · [Work and writing](#selected-work-and-writing) · [Team](#team) · [FAQ](#frequently-asked-questions) · [Contact](#contact-7scribes)
+
+> **Our rule:** automate the repeatable, keep humans on the judgment calls, and log everything in between.
 
 ## The 7 + S idea
 
-Our mark is a **7 and an S combined**, and it is also how we work:
+Our logo is a **7 and an S combined**, and it describes how we work:
 
-| | |
-|---|---|
-| **7** | Seven disciplines under one roof: AI agents, web, mobile, AI video, marketing and SEO, custom software, and UI/UX. No hand-offs between five different vendors. |
-| **+ S** | **Systems, not one-off deliverables.** Every project is built so the pieces feed each other: the website feeds the agent, the agent feeds your CRM, the content feeds search and AI answers. |
-| **= 7Scribes** | One team in Lahore, building for clients in the USA, UK, Canada and worldwide since 2023. |
+- **7 disciplines** under one roof: AI agents, web development, mobile apps, AI video, digital marketing and SEO, custom software, and UI/UX design. No hand-offs between five different vendors.
+- **+ S for Systems.** Every project is built so the pieces feed each other. The website feeds the agent, the agent feeds your CRM, and the content feeds Google and AI search answers.
+- **= 7Scribes.** One accountable team of six, from first call to launch and improvement.
 
 ```yaml
 # 7scribes.system
@@ -37,109 +37,99 @@ input:   your knowledge, your process, your customers' questions
 layer:   AI agents + automation + search-ready content
 output:  answered calls, booked appointments, resolved tickets,
          qualified leads, and hours returned to your team
-rule:    automate the repeatable, keep humans on the judgement calls
 ```
 
-## How a 7Scribes system fits together
+## AI agent and software development services
+
+| Service | What it takes in | What you get back |
+|---|---|---|
+| **AI solutions and autonomous agents** | Calls, chats, intake forms, support tickets | Answered, qualified and routed requests, with an audit trail and human hand-off |
+| **Full-stack web development** | Your offer and your market | A fast website built to rank on Google and be cited by AI search |
+| **Mobile app development** | A workflow your customers repeat | A cross-platform iOS and Android app that feels native |
+| **AI video production** | One product, one message | Video ads for Meta, Instagram Reels and TikTok, made to test and iterate |
+| **Digital marketing, SEO, GEO and AEO** | Search demand you are not capturing | Content targeting winnable, low-competition keywords and AI answers |
+| **Custom software** | A process no off-the-shelf tool fits | Software shaped around your workflow, not the other way round |
+| **UI/UX design** | Confused users and dropped conversions | Interfaces people understand in seconds, on any device |
+
+Start with our [AI solutions and autonomous agents](https://7scribes.com/ai-solutions), see how we approach [full-stack web development](https://7scribes.com/full-stack-web), or read the [7Scribes blog on AI agents, SEO, GEO and AEO](https://7scribes.com/blog).
+
+## One system, not seven separate projects
 
 ```mermaid
 %%{init: {"theme": "base", "themeVariables": {"primaryColor": "#002060", "primaryTextColor": "#ffffff", "primaryBorderColor": "#20A0E0", "lineColor": "#008080", "secondaryColor": "#20A0E0", "tertiaryColor": "#20A060"}}}%%
 flowchart LR
-    A["Your knowledge<br/>docs, data, policies, process"] --> B["The Scribe layer<br/>AI agents, RAG, automation"]
-    B --> C["Customer surfaces<br/>website, app, voice, chat, video"]
+    A["Your knowledge<br/>docs, data, policies, process"] --> B["AI agents and automation<br/>voice, chat, intake, support"]
+    B --> C["Customer surfaces<br/>website, app, video"]
     C --> D["Growth engine<br/>SEO, GEO and AEO content"]
     D --> E["Results<br/>leads, bookings, resolved tickets"]
-    E -.->|"every result teaches the system"| A
+    E -.->|"every result improves the system"| A
 ```
 
-Most agencies sell you one box in that diagram. We build the loop.
+Most agencies sell you one box in that diagram. We build the loop, so each part makes the others more valuable.
 
-## The seven scribes
+## Who we help and where to start
 
-Each discipline is written as a job with an input and an output, because that is how we scope work.
+You do not need all seven disciplines. Most clients start with one leak, prove the value, then expand.
 
-| # | Discipline | Takes in | Gives back |
-|---|---|---|---|
-| 01 | **AI Solutions and Autonomous Agents** | Calls, chats, intake forms, support tickets | Answered, qualified and routed requests, with an audit trail you can inspect |
-| 02 | **Full-Stack Web Development** | Your offer and your market | A fast website built to rank on Google and be cited by AI search |
-| 03 | **Mobile App Development** | A workflow your customers repeat | A cross-platform app for iOS and Android that feels native |
-| 04 | **AI Video Production** | One product, one message | Scroll-stopping video ads for Meta, Instagram Reels and TikTok |
-| 05 | **Digital Marketing and SEO** | Search demand you are not capturing | Content and campaigns targeting winnable, low-competition keywords |
-| 06 | **Custom Software** | A process no off-the-shelf tool fits | Software shaped around your workflow, not the other way round |
-| 07 | **UI/UX Design** | Confused users and dropped conversions | Interfaces people understand in seconds, on any device |
-
-## Start where it hurts
-
-You do not need all seven. Most clients start with one leak and expand.
-
-| If this sounds familiar | Start here | First thing you get |
+| If this sounds familiar | Start here | First deliverable |
 |---|---|---|
-| Calls and enquiries go unanswered after hours | AI voice or chat agent | A working agent on your real FAQs, with human hand-off rules |
+| Calls and enquiries go unanswered after hours | AI voice or chat agent | A working agent on your real FAQs, with clear human hand-off rules |
 | Your team answers the same questions all day | Support automation | An agent trained on your policies that resolves routine tickets first |
-| New clients mean endless intake emails | Intake automation | A guided intake flow that collects, checks and files everything |
-| ChatGPT and Google never mention your business | GEO and AEO audit | A clear list of what to fix so AI answers can find and cite you |
-| Your website looks fine but brings no leads | Web rebuild plus SEO | A search-ready site with service pages built around buyer intent |
-| Ads are getting expensive and creative is stale | AI video production | A batch of testable video ads, made to be iterated, not admired |
+| New clients mean endless intake emails | Client intake automation | A guided flow that collects, checks and files everything |
+| ChatGPT and Google never mention your business | GEO and AEO audit | A clear list of fixes so AI answers can find and cite you |
+| Your website looks fine but brings no leads | Website rebuild plus SEO | Service pages built around buyer intent and winnable keywords |
+| Ad creative is stale and costs keep rising | AI video production | A batch of testable video ads, made to be iterated |
 
-## From scroll to system
+## How we work
 
-<details>
-<summary><b>1. Discovery</b> - we read before we write</summary>
-<br />
-A consultation to understand your goals, your customers and where time or revenue is leaking. We tell you plainly if automation is not the answer.
-</details>
+1. **Discovery.** Goals, customers, and where time or revenue is leaking. If automation is not the answer, we say so.
+2. **Strategy.** Roadmap, technology, timelines and fixed scope, on one page before code exists.
+3. **Design.** Interfaces, prototypes and, for agents, the exact conversation flows and hand-off rules.
+4. **Build.** Agile sprints with regular demos and clean, maintainable code.
+5. **Test.** Cross-browser, device, load and security testing. For agents: accuracy and what happens when it does not know.
+6. **Launch and improve.** Deployment, monitoring and improvement from real use.
 
-<details>
-<summary><b>2. Strategy and planning</b> - the outline</summary>
-<br />
-Roadmap, technology choices, timelines and a fixed scope. You see the whole system on one page before any code exists.
-</details>
+### Standards we build to
 
-<details>
-<summary><b>3. Design and prototype</b> - the draft</summary>
-<br />
-Wireframes, interface designs and, for agents, the exact conversation flows and hand-off rules, reviewed with you before build.
-</details>
+- **Auditable by design.** Conversations are logged, sources are traceable, and hand-off rules are explicit.
+- **Privacy aware.** Access control and data handling are scoped to your requirements, including regulated workflows where a BAA or equivalent agreement is needed.
+- **Honest scope.** We tell you what to build first, and what not to build yet.
 
-<details>
-<summary><b>4. Development</b> - the writing</summary>
-<br />
-Agile sprints with regular demos. Clean, modular, maintainable code, and agents tested against your real edge cases, not demo questions.
-</details>
+## Current focus
 
-<details>
-<summary><b>5. Testing and QA</b> - the proofread</summary>
-<br />
-Cross-browser, multi-device, load and security testing. For AI agents: accuracy checks, refusal behaviour, and what happens when the agent does not know.
-</details>
+- **Applied AI agents for real operations:** client intake, voice agents, support resolution and workflow automation, with auditability built in.
+- **GEO and AEO:** helping businesses get found and cited in Google AI Overviews, ChatGPT and other AI answers, alongside classic SEO.
+- **Search-ready web platforms** on modern stacks and Cloudflare, with content systems that publish consistently.
+- **AI video** that gives marketing teams fresh creative to test every week, not one expensive hero video.
 
-<details>
-<summary><b>6. Launch and support</b> - the publication</summary>
-<br />
-Cloud deployment, monitoring, updates and ongoing improvement. Systems get better with use, and we stay for that part.
-</details>
+## Technology stack
 
-## Tools of the trade
+- **AI and automation:** LLM integrations, RAG pipelines, AI voice and chat agents, n8n, Make, custom APIs
+- **Web:** TypeScript, React, WordPress where it fits, Cloudflare hosting and media delivery
+- **Mobile:** Flutter for cross-platform iOS and Android apps
+- **Growth:** technical SEO, GEO and AEO content systems, analytics-driven iteration
 
 <p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-002060?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20A0E0?style=for-the-badge&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/Flutter-2080A0?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Python-008080?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Cloudflare-20A060?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/WordPress-002060?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
+  <img src="https://img.shields.io/badge/TypeScript-002060?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-20A0E0?style=flat-square&logo=react&logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/Flutter-2080A0?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Python-008080?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Cloudflare-20A060?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/RAG%20pipelines-002060?style=flat-square" alt="RAG pipelines" />
+  <img src="https://img.shields.io/badge/n8n-20A0E0?style=flat-square&logo=n8n&logoColor=white" alt="n8n workflow automation" />
+  <img src="https://img.shields.io/badge/WordPress-008080?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/LLM%20integrations-20A0E0?style=for-the-badge" alt="LLM integrations" />
-  <img src="https://img.shields.io/badge/RAG%20pipelines-2080A0?style=for-the-badge" alt="RAG pipelines" />
-  <img src="https://img.shields.io/badge/n8n-008080?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-  <img src="https://img.shields.io/badge/Make-20A060?style=for-the-badge&logo=make&logoColor=white" alt="Make" />
-  <img src="https://img.shields.io/badge/SEO%20%2F%20GEO%20%2F%20AEO-002060?style=for-the-badge" alt="SEO, GEO and AEO" />
-  <img src="https://img.shields.io/badge/AI%20video-20A0E0?style=for-the-badge" alt="AI video production" />
-</p>
+## Selected work and writing
 
-## The hands behind the system
+- **[7scribes.com](https://7scribes.com)** - our own site and publishing system, built for SEO, GEO and AEO with daily in-depth guides.
+- **[Coding with 7Scribes](https://coding.7scribes.com)** - our coding education platform.
+- **[AI client intake for law firms](https://7scribes.com/ai-agent-law-firm-client-intake)** - how an AI agent handles intake without losing the human touch.
+- **[Generative engine optimization, explained](https://7scribes.com/generative-engine-optimization-geo)** - what GEO is and how businesses get cited by AI search.
+- **[AI solutions and agents](https://7scribes.com/ai-solutions-and-agents)** - a practical guide to where AI agents create value first.
+- **[Sevenscribes on GitHub](https://github.com/Sevenscribes)** - our organization account for team projects.
+
+## Team
 
 | Person | Role | Focus |
 |---|---|---|
@@ -164,55 +154,56 @@ Cloud deployment, monitoring, updates and ongoing improvement. Systems get bette
 >
 > **Muhammad Khan**, Founder of Askoli Adventure
 
-## Questions we get asked
+## Frequently asked questions
 
-<details>
-<summary><b>Will an AI agent replace my team?</b></summary>
-<br />
-No. We automate the repeatable work (answering routine questions, collecting intake details, chasing status updates) and route judgement calls to your people, with the full conversation attached.
-</details>
+### What does 7Scribes do?
 
-<details>
-<summary><b>Can we see what the agent said and why?</b></summary>
-<br />
-Yes. Auditability is a design requirement for us, not an add-on. Conversations are logged, sources are traceable, and hand-off rules are explicit.
-</details>
+7Scribes builds AI agents, websites, mobile apps, AI video and SEO, GEO and AEO growth systems for businesses, mainly in the USA, UK and Canada. The team is based in Lahore, Pakistan and works worldwide.
 
-<details>
-<summary><b>Do you only work with big companies?</b></summary>
-<br />
-No. Most of our work is for growing businesses that need senior-level build quality without hiring a full in-house team.
-</details>
+### Will an AI agent replace my team?
 
-<details>
-<summary><b>Where are you based, and which time zones do you cover?</b></summary>
-<br />
-Lahore, Pakistan, working with clients in the USA, UK, Canada and worldwide. Calls are scheduled around your time zone.
-</details>
+No. We automate repeatable work, such as answering routine questions, collecting intake details and giving status updates, and route judgment calls to your people with the full conversation attached.
 
-## Start a project
+### Can we see what the agent said and why?
 
-Tell us where the leak is. We will reply with what we would build first, and what we would not build yet.
+Yes. Auditability is a design requirement, not an add-on. Conversations are logged, sources are traceable, and hand-off rules are agreed before launch.
+
+### What is GEO, and why does it matter?
+
+GEO, or generative engine optimization, is how a business gets found and cited inside AI answers from tools like ChatGPT and Google AI Overviews. It sits alongside SEO: SEO helps you rank in links, GEO helps you be quoted in answers.
+
+### Do you only work with large companies?
+
+No. Most of our work is for growing businesses that need senior build quality without hiring a full in-house team.
+
+### Where is 7Scribes based?
+
+Lahore, Pakistan. Calls and delivery are scheduled around client time zones in the USA, UK, Canada and worldwide.
+
+## Contact 7Scribes
+
+Tell us where time or revenue is leaking. We will reply with what we would build first, and what we would not build yet.
 
 <p align="center">
-  <a href="https://calendly.com/sevenscribes7/free-consultation"><img src="https://img.shields.io/badge/Book%20a%20free%2030%20minute%20call-00E080?style=for-the-badge" alt="Book a free 30 minute consultation call" /></a>
-  <a href="https://7scribes.com"><img src="https://img.shields.io/badge/Explore%207scribes.com-002060?style=for-the-badge" alt="Explore 7scribes.com" /></a>
-  <a href="https://coding.7scribes.com"><img src="https://img.shields.io/badge/Learn%20with%20us-coding.7scribes.com-20A0E0?style=for-the-badge" alt="Coding with 7Scribes platform" /></a>
+  <a href="https://calendly.com/sevenscribes7/free-consultation"><img src="https://img.shields.io/badge/Book%20a%20free%2030%20minute%20call-20A060?style=for-the-badge" alt="Book a free 30 minute consultation call with 7Scribes" /></a>
+  <a href="https://7scribes.com/contact"><img src="https://img.shields.io/badge/Contact%207Scribes-002060?style=for-the-badge" alt="Contact 7Scribes through the website" /></a>
 </p>
 
 <p align="center">
-  <a href="https://x.com/7Scribes">X</a> |
-  <a href="https://www.facebook.com/7Scribes/">Facebook</a> |
-  <a href="https://www.instagram.com/7scribes/">Instagram</a> |
-  <a href="https://www.youtube.com/@CodingWith7Scribes">YouTube</a> |
+  <a href="https://7scribes.com">7Scribes website</a> |
+  <a href="https://7scribes.com/about">About 7Scribes</a> |
+  <a href="https://x.com/7Scribes">7Scribes on X</a> |
+  <a href="https://www.facebook.com/7Scribes/">7Scribes on Facebook</a> |
+  <a href="https://www.instagram.com/7scribes/">7Scribes on Instagram</a> |
+  <a href="https://www.youtube.com/@CodingWith7Scribes">Coding with 7Scribes on YouTube</a> |
   <a href="mailto:contact@7scribes.com">contact@7scribes.com</a>
 </p>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E080,35:008080,65:20A0E0,100:002060&height=110&section=footer" width="100%" alt="7Scribes footer banner in bright green, teal, sky blue and deep navy" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E080,35:008080,65:20A0E0,100:002060&height=100&section=footer" width="100%" alt="7Scribes footer banner in bright green, teal, sky blue and deep navy" />
 
 <p><b>7 disciplines. 1 system. 7Scribes.</b></p>
-<p>© 2026 7Scribes. All rights reserved.</p>
+<p>© 2026 7Scribes, Lahore, Pakistan. Profile updated December 2026.</p>
 
 </div>
