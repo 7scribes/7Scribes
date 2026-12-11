@@ -123,7 +123,7 @@ You do not need all seven disciplines. Most clients start with one leak, prove t
 ## Selected work and writing
 
 - **[7scribes.com](https://7scribes.com)** - our own site and publishing system, built for SEO, GEO and AEO with daily in-depth guides.
-- **[Coding with 7Scribes](https://coding.7scribes.com)** - our coding education platform.
+- **[7Scribes on YouTube](https://www.youtube.com/@7Scribes)** - coding education and digital services from the 7Scribes team.
 - **[AI client intake for law firms](https://7scribes.com/ai-agent-law-firm-client-intake)** - how an AI agent handles intake without losing the human touch.
 - **[Generative engine optimization, explained](https://7scribes.com/generative-engine-optimization-geo)** - what GEO is and how businesses get cited by AI search.
 - **[AI solutions and agents](https://7scribes.com/ai-solutions-and-agents)** - a practical guide to where AI agents create value first.
@@ -195,7 +195,7 @@ Tell us where time or revenue is leaking. We will reply with what we would build
   <a href="https://x.com/7Scribes">7Scribes on X</a> |
   <a href="https://www.facebook.com/7Scribes/">7Scribes on Facebook</a> |
   <a href="https://www.instagram.com/7scribes/">7Scribes on Instagram</a> |
-  <a href="https://www.youtube.com/@CodingWith7Scribes">Coding with 7Scribes on YouTube</a> |
+  <a href="https://www.youtube.com/@7Scribes">7Scribes on YouTube</a> |
   <a href="mailto:contact@7scribes.com">contact@7scribes.com</a>
 </p>
 
